@@ -1,0 +1,36 @@
+step1
+  buid the docker image => 
+
+docker build -t api .
+
+step2 
+run docker => 
+
+docker run -it --rm -p 3001:3001 api
+
+
+step3 
+run docker compose file =>
+
+docker compose up -d
+docker compose up -d --build
+
+docker compose down
+
+step4
+
+docker ps
+docker images
+docker logs musing_joliot
+docker stop musing_joliot
+
+docker ps -a
+
+docker stop <container_id>
+docker rm <container_id>
+docker rmi <image_name>
+
+
+step5
+npx gitignore node
+
