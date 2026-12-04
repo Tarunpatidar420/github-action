@@ -33,4 +33,15 @@ docker rmi <image_name>
 
 step5
 npx gitignore node
+git init
+git add .
+git commit -m 'first'
+git remote add origin 'https://github.com/Tarunpatidar420/github-action'
+git push -u origin main
+git log --oneline -5
+git log --oneline --all
+
+
+step6
+
 
