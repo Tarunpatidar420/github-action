@@ -43,5 +43,13 @@ git log --oneline --all
 
 
 step6
+git add .
+git commit -m "Fix GitHub Actions workflow"
+git pull --rebase origin main
+git push origin main
+
+
+step7
+
 
 
